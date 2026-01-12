@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhenuja</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        header {
+            background: #2e7d32;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            background: #388e3c;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dhenuja</h1>
+    <p>આપનું સ્વાગત છે</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <div class="card" id="home">
+        <h2>Home</h2>
+        <p>આ Dhenuja ની responsive website છે, જે mobile અને computer બંનેમાં સારી રીતે ખુલશે.</p>
+    </div>
+
+    <div class="card" id="about">
+        <h2>About Us</h2>
+        <p>અહીં તમારી company / business વિશે માહિતી લખી શકો છો.</p>
+    </div>
+
+    <div class="card" id="services">
+        <h2>Services</h2>
+        <ul>
+            <li>Service 1</li>
+            <li>Service 2</li>
+            <li>Service 3</li>
+        </ul>
+    </div>
+
+    <div class="card" id="contact">
+        <h2>Contact</h2>
+        <p>Mobile: 9XXXXXXXXX</p>
+        <p>Email: info@dhenuja.com</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Dhenuja. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
